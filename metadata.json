@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Smart AI AeroFan",
+  "description": "A modernized, interactive 3D-style fan simulator with speed control, temperature modes (Cool/Warm), oscillation, and Gemini AI voice-command style control.",
+  "requestFramePermissions": []
+}
